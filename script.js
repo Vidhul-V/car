@@ -28,7 +28,7 @@ function retrieve() {
     let key = ckey1.value;
     let cardetails = JSON.parse(localStorage.getItem(key));
     
-    let result = document.getElementById("keyresult"); /
+    let result = document.getElementById("keyresult"); 
 
     if (cardetails) {
         result.innerHTML = `
